@@ -31,8 +31,7 @@ class NebelContext:
             'ConvertedFromFile',
             'ConvertedFromID',
             'ConvertedFromTitle',
-            'Level',
-            'TargetModQuality'
+            'Level'
         }
         self.allMetadataFields = self.mandatoryMetadataFields | self.optionalMetadataFields
         self.templatePath = ''
